@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T16:20:36Z",
-  "total_rows": 23163,
+  "generated_at": "2026-11-29T16:22:02Z",
+  "total_rows": 23306,
   "clients": {
     "Amazon": {
-      "total": 18581,
-      "on_topic": 155,
-      "off_topic": 18426,
+      "total": 18724,
+      "on_topic": 158,
+      "off_topic": 18566,
       "reviews": [
         {
           "source": "play_store",
@@ -89,6 +89,42 @@
           "product_area": "onboarding_general",
           "severity": "critical",
           "claude_summary": "User could not complete age verification due to an infinite loading screen.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-11T04:17:17+00:00",
+          "language": "ar",
+          "raw_text": "شركة أمازون بتعامل مع عملائها كانهم متهمين صور بطاقتك وصور نفسك ناقص حاجة واحده امسك رقم وصور نفسك شركة أمازون بتعامل معانا لو كنا متهمين والتهمه هي أن الواحد بشتري وعجبي",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User objects to taking ID and selfie photos, feeling treated like a suspect.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-10T23:37:12+00:00",
+          "language": "en",
+          "raw_text": "terrible policies and products, items are delivered either wrong or missing items, return policy requires Personal ID It literally sucks..",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User objects to Amazon requiring personal ID for product returns.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-10T20:32:47+00:00",
+          "language": "en",
+          "raw_text": "Amazon hates disabled people. Can't use their age verification system because my photo blurs due to hand tremors. Customer service was useless. I'm about to be made redundant due to my disability, and now I can't even buy something I need for the small business I'm about to set up. I'm housebound so I can't even get to the nearest store that provides what I'm looking for. This company used to be a life line for me, but lately it's been a pain in the neck.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "Disabled user with hand tremors is unable to complete photo age verification due to image blur.",
           "valify_scope": "true"
         },
         {
@@ -1870,9 +1906,9 @@
       ]
     },
     "Thndr": {
-      "total": 610,
-      "on_topic": 19,
-      "off_topic": 591,
+      "total": 615,
+      "on_topic": 20,
+      "off_topic": 595,
       "reviews": [
         {
           "source": "play_store",
@@ -1884,6 +1920,18 @@
           "product_area": "onboarding_general",
           "severity": "critical",
           "claude_summary": "User objects to sharing personal information for identity verification.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-10T22:04:20+00:00",
+          "language": "ar",
+          "raw_text": "هو فتح لي باب الاستثمار اجراءات بسيطه او بطريقه سهله",
+          "sentiment": "positive",
+          "feedback_type": "compliment",
+          "product_area": "onboarding_general",
+          "severity": "none",
+          "claude_summary": "User praises the simple and easy onboarding procedures for starting investments.",
           "valify_scope": "true"
         },
         {
@@ -2105,9 +2153,9 @@
       ]
     },
     "Klivvr": {
-      "total": 365,
+      "total": 367,
       "on_topic": 27,
-      "off_topic": 338,
+      "off_topic": 340,
       "reviews": [
         {
           "source": "play_store",
@@ -2436,9 +2484,9 @@
       ]
     },
     "Rabbit": {
-      "total": 394,
+      "total": 395,
       "on_topic": 6,
-      "off_topic": 388,
+      "off_topic": 389,
       "reviews": [
         {
           "source": "play_store",
@@ -2515,9 +2563,9 @@
       ]
     },
     "ADIB": {
-      "total": 518,
+      "total": 521,
       "on_topic": 1,
-      "off_topic": 517,
+      "off_topic": 520,
       "reviews": [
         {
           "source": "play_store",
@@ -2534,9 +2582,9 @@
       ]
     },
     "Midbank": {
-      "total": 335,
+      "total": 337,
       "on_topic": 19,
-      "off_topic": 316,
+      "off_topic": 318,
       "reviews": [
         {
           "source": "play_store",
@@ -2824,9 +2872,9 @@
       ]
     },
     "Khazna": {
-      "total": 173,
+      "total": 176,
       "on_topic": 2,
-      "off_topic": 171,
+      "off_topic": 174,
       "reviews": [
         {
           "source": "play_store",
