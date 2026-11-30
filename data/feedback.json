@@ -1,12 +1,72 @@
 {
-  "generated_at": "2026-11-29T16:22:02Z",
-  "total_rows": 23306,
+  "generated_at": "2026-11-30T20:03:35Z",
+  "total_rows": 23457,
   "clients": {
     "Amazon": {
-      "total": 18724,
-      "on_topic": 158,
-      "off_topic": 18566,
+      "total": 18816,
+      "on_topic": 163,
+      "off_topic": 18653,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-11-29T11:37:52+00:00",
+          "language": "ar",
+          "raw_text": "خدمة سيئة جدا . حبيت ارجع منتج استلمته في نفس يوم استلامه اتفاجئت انهم طبقوا سياسة جديدة فيها انتهاك لخصوصية الناس في الشرق الاوسط تحديدا انك لازم بعد متصور البطاقة وش وظهر لازم تفتح الكاميرا وتلف وشك يمين وشمال كانهم بيصوروا مجرمين علشان يتأكدوا من شخصيتك وحسب مبحثت السياسة دي مبتتطبقش في امريكا ولا في اوروبا لانهم عندهم قوانين تحميهم",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "liveness_detection",
+          "severity": "high",
+          "claude_summary": "User complains about privacy violation requiring national ID scan and head-movement liveness verification to return an item.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-27T23:25:42+00:00",
+          "language": "en",
+          "raw_text": "if you're a foreigner in Brazil don't bother. they will block your account because they can't verify your identity.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User states accounts are blocked for foreigners due to failure to verify identity.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-27T22:16:34+00:00",
+          "language": "en",
+          "raw_text": "I was unable to create an account in the app",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User was unable to create an account in the app.",
+          "valify_scope": "unsure"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-27T17:51:27+00:00",
+          "language": "ar",
+          "raw_text": "حاولت ارجاع اشياء مشتراه بسعر بسيط لا يتعدى 370 جنيه وجدت عراقيل بهدف من هي الترجيع والاسوء من ذلك هو طلب طلب معلومات شخصيه وصور لي طبعا ذلك بهدف شرير هو جمع المعلومات خاصه وانا اقوم بالترجيع من حسابي علي امازون بالاضافه الى انني وجدت التطبيق يقوم بحفظ الارقام السريه للبطاقات وهو ما يخالف القانون ويتيح له خصم مبالغ على حسابي دون موافقتي",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User complains about hurdles and identity photo requirements when trying to return an item on Amazon.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-27T17:13:59+00:00",
+          "language": "en",
+          "raw_text": "ordered a kettle. didn't arrive. won't refund because I've no id. scammers. 1 star is generous",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User was denied a refund for an undelivered order due to lacking an ID for verification.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-11-19T00:02:26+00:00",
@@ -1906,9 +1966,9 @@
       ]
     },
     "Thndr": {
-      "total": 615,
+      "total": 617,
       "on_topic": 20,
-      "off_topic": 595,
+      "off_topic": 597,
       "reviews": [
         {
           "source": "play_store",
@@ -2153,9 +2213,9 @@
       ]
     },
     "Klivvr": {
-      "total": 367,
+      "total": 368,
       "on_topic": 27,
-      "off_topic": 340,
+      "off_topic": 341,
       "reviews": [
         {
           "source": "play_store",
@@ -2484,9 +2544,9 @@
       ]
     },
     "Rabbit": {
-      "total": 395,
+      "total": 396,
       "on_topic": 6,
-      "off_topic": 389,
+      "off_topic": 390,
       "reviews": [
         {
           "source": "play_store",
@@ -2563,9 +2623,9 @@
       ]
     },
     "ADIB": {
-      "total": 521,
+      "total": 524,
       "on_topic": 1,
-      "off_topic": 520,
+      "off_topic": 523,
       "reviews": [
         {
           "source": "play_store",
@@ -2817,9 +2877,9 @@
       ]
     },
     "Raya": {
-      "total": 11,
+      "total": 12,
       "on_topic": 4,
-      "off_topic": 7,
+      "off_topic": 8,
       "reviews": [
         {
           "source": "play_store",
