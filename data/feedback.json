@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T02:52:46Z",
-  "total_rows": 23617,
+  "generated_at": "2026-12-03T07:55:55Z",
+  "total_rows": 23765,
   "clients": {
     "Amazon": {
-      "total": 19014,
+      "total": 19037,
       "on_topic": 164,
-      "off_topic": 18850,
+      "off_topic": 18873,
       "reviews": [
         {
           "source": "play_store",
@@ -1978,9 +1978,9 @@
       ]
     },
     "Thndr": {
-      "total": 617,
+      "total": 618,
       "on_topic": 20,
-      "off_topic": 597,
+      "off_topic": 598,
       "reviews": [
         {
           "source": "play_store",
@@ -2225,9 +2225,9 @@
       ]
     },
     "Klivvr": {
-      "total": 374,
+      "total": 377,
       "on_topic": 28,
-      "off_topic": 346,
+      "off_topic": 349,
       "reviews": [
         {
           "source": "play_store",
@@ -2568,9 +2568,9 @@
       ]
     },
     "Rabbit": {
-      "total": 400,
+      "total": 403,
       "on_topic": 6,
-      "off_topic": 394,
+      "off_topic": 397,
       "reviews": [
         {
           "source": "play_store",
