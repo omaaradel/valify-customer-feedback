@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T07:55:55Z",
-  "total_rows": 23765,
+  "generated_at": "2026-12-04T15:35:28Z",
+  "total_rows": 23907,
   "clients": {
     "Amazon": {
-      "total": 19037,
-      "on_topic": 164,
-      "off_topic": 18873,
+      "total": 19249,
+      "on_topic": 165,
+      "off_topic": 19084,
       "reviews": [
         {
           "source": "play_store",
@@ -125,6 +125,18 @@
           "product_area": "onboarding_general",
           "severity": "critical",
           "claude_summary": "KDP account restricted after identity verification failed repeatedly without human support.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-13T22:15:07+00:00",
+          "language": "ar",
+          "raw_text": "شركة أمازون بتعامل مع مرتجعات عملائها كانهم متهمين صور بطاقتك وصور نفسك ناقص حاجة واحده امسك رقم وصور نفسك شركة أمازون بتعامل معانا لو كنا متهمين والتهمه هي أن الواحد بشتري وعجبي",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User expresses frustration over being required to scan ID and take a selfie for item returns.",
           "valify_scope": "true"
         },
         {
@@ -1978,9 +1990,9 @@
       ]
     },
     "Thndr": {
-      "total": 618,
+      "total": 627,
       "on_topic": 20,
-      "off_topic": 598,
+      "off_topic": 607,
       "reviews": [
         {
           "source": "play_store",
@@ -2225,9 +2237,9 @@
       ]
     },
     "Klivvr": {
-      "total": 377,
+      "total": 379,
       "on_topic": 28,
-      "off_topic": 349,
+      "off_topic": 351,
       "reviews": [
         {
           "source": "play_store",
@@ -2568,9 +2580,9 @@
       ]
     },
     "Rabbit": {
-      "total": 403,
+      "total": 406,
       "on_topic": 6,
-      "off_topic": 397,
+      "off_topic": 400,
       "reviews": [
         {
           "source": "play_store",
@@ -2647,9 +2659,9 @@
       ]
     },
     "ADIB": {
-      "total": 524,
+      "total": 526,
       "on_topic": 1,
-      "off_topic": 523,
+      "off_topic": 525,
       "reviews": [
         {
           "source": "play_store",
@@ -2956,9 +2968,9 @@
       ]
     },
     "Khazna": {
-      "total": 178,
+      "total": 180,
       "on_topic": 2,
-      "off_topic": 176,
+      "off_topic": 178,
       "reviews": [
         {
           "source": "play_store",
