@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T15:35:28Z",
-  "total_rows": 23907,
+  "generated_at": "2026-12-05T16:26:12Z",
+  "total_rows": 24049,
   "clients": {
     "Amazon": {
-      "total": 19249,
-      "on_topic": 165,
-      "off_topic": 19084,
+      "total": 19455,
+      "on_topic": 166,
+      "off_topic": 19289,
       "reviews": [
         {
           "source": "play_store",
@@ -89,6 +89,18 @@
           "product_area": "nid_verification",
           "severity": "high",
           "claude_summary": "User's account was locked and they were forced to submit their ID and wait 24-48 hours.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-16T10:01:55+00:00",
+          "language": "ar",
+          "raw_text": "أسوأ تجربه كرهتني في الاون لاين كله والمندوب قدامي والسلعه مكسوره ومش راضي بيرجع لي فلوسي يقولي اتواصل مع خدمه العملا وطالبين صوره البطاقه وش وظهر واصور نفسي ايه الهبل ده ولما صممت قالولي هنحذف حسابك ماتحذفوه يعني هتعاقبوني يا اما اخد حاجه مكسوره او تخذفوا حسابي لأ احذفوه انا اصلا مش هتعامل مع الابلكيشن السيئ ده تاني",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User strongly objects to capturing front/back of ID and selfie to return a broken item.",
           "valify_scope": "true"
         },
         {
@@ -1990,9 +2002,9 @@
       ]
     },
     "Thndr": {
-      "total": 627,
+      "total": 632,
       "on_topic": 20,
-      "off_topic": 607,
+      "off_topic": 612,
       "reviews": [
         {
           "source": "play_store",
@@ -2237,9 +2249,9 @@
       ]
     },
     "Klivvr": {
-      "total": 379,
+      "total": 381,
       "on_topic": 28,
-      "off_topic": 351,
+      "off_topic": 353,
       "reviews": [
         {
           "source": "play_store",
@@ -2580,9 +2592,9 @@
       ]
     },
     "Rabbit": {
-      "total": 406,
+      "total": 407,
       "on_topic": 6,
-      "off_topic": 400,
+      "off_topic": 401,
       "reviews": [
         {
           "source": "play_store",
@@ -2659,9 +2671,9 @@
       ]
     },
     "ADIB": {
-      "total": 526,
+      "total": 529,
       "on_topic": 1,
-      "off_topic": 525,
+      "off_topic": 528,
       "reviews": [
         {
           "source": "play_store",
@@ -2678,9 +2690,9 @@
       ]
     },
     "Midbank": {
-      "total": 337,
+      "total": 338,
       "on_topic": 19,
-      "off_topic": 318,
+      "off_topic": 319,
       "reviews": [
         {
           "source": "play_store",
@@ -2968,9 +2980,9 @@
       ]
     },
     "Khazna": {
-      "total": 180,
+      "total": 182,
       "on_topic": 2,
-      "off_topic": 178,
+      "off_topic": 180,
       "reviews": [
         {
           "source": "play_store",
