@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T16:26:12Z",
-  "total_rows": 24049,
+  "generated_at": "2026-12-06T16:32:34Z",
+  "total_rows": 24215,
   "clients": {
     "Amazon": {
-      "total": 19455,
-      "on_topic": 166,
-      "off_topic": 19289,
+      "total": 19634,
+      "on_topic": 169,
+      "off_topic": 19465,
       "reviews": [
         {
           "source": "play_store",
@@ -65,6 +65,42 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User was denied a refund for an undelivered order due to lacking an ID for verification.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-27T07:02:21+00:00",
+          "language": "en",
+          "raw_text": "I installed to try and verify my identity, but that's apparently not allowed if I can't pass 2-factor authentication using a number that I no longer have access to",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User cannot complete identity verification because two-factor authentication requires an inaccessible phone number.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-26T10:27:49+00:00",
+          "language": "ar",
+          "raw_text": "مش راضين يرجعو فلوسي و القطعة الناقصة و عاوزين صورة البطاقة",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User complains about being required to submit a national ID photo to get a refund for a missing item.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-25T19:38:27+00:00",
+          "language": "ar",
+          "raw_text": "اصبح برنامج لا يصلح ل الاستخدام و خصوصا عند طلب استرجاع يطلب بياناتك الشخصية الهامة لكي يجمعها و يعطها ل منظمات برنامج قذر",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User complains about being asked for personal identity data when requesting an item return.",
           "valify_scope": "true"
         },
         {
@@ -2002,9 +2038,9 @@
       ]
     },
     "Thndr": {
-      "total": 632,
+      "total": 636,
       "on_topic": 20,
-      "off_topic": 612,
+      "off_topic": 616,
       "reviews": [
         {
           "source": "play_store",
@@ -2249,9 +2285,9 @@
       ]
     },
     "Klivvr": {
-      "total": 381,
+      "total": 388,
       "on_topic": 28,
-      "off_topic": 353,
+      "off_topic": 360,
       "reviews": [
         {
           "source": "play_store",
@@ -2592,9 +2628,9 @@
       ]
     },
     "Rabbit": {
-      "total": 407,
+      "total": 409,
       "on_topic": 6,
-      "off_topic": 401,
+      "off_topic": 403,
       "reviews": [
         {
           "source": "play_store",
@@ -2671,9 +2707,9 @@
       ]
     },
     "ADIB": {
-      "total": 529,
+      "total": 534,
       "on_topic": 1,
-      "off_topic": 528,
+      "off_topic": 533,
       "reviews": [
         {
           "source": "play_store",
@@ -2980,9 +3016,9 @@
       ]
     },
     "Khazna": {
-      "total": 182,
+      "total": 185,
       "on_topic": 2,
-      "off_topic": 180,
+      "off_topic": 183,
       "reviews": [
         {
           "source": "play_store",
