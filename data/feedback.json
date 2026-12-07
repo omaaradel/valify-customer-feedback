@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:32:34Z",
-  "total_rows": 24215,
+  "generated_at": "2026-12-07T20:01:32Z",
+  "total_rows": 24378,
   "clients": {
     "Amazon": {
-      "total": 19634,
-      "on_topic": 169,
-      "off_topic": 19465,
+      "total": 19811,
+      "on_topic": 172,
+      "off_topic": 19639,
       "reviews": [
         {
           "source": "play_store",
@@ -105,6 +105,18 @@
         },
         {
           "source": "play_store",
+          "post_date": "2026-11-23T04:04:10+00:00",
+          "language": "en",
+          "raw_text": "age verification keeps failing. customer services can't help absolute joke",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User unable to complete age verification step, customer service unhelpful.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
           "post_date": "2026-11-19T00:02:26+00:00",
           "language": "en",
           "raw_text": "Extremely frustrating experience with Amazon. First, my Klarna card was declined for no clear reason. When I switched to Monzo Flex, the order went through initially, but it was suddenly cancelled and my account was suspended. During verification, I mistakenly entered my secondary email address, and instead of allowing a simple correction, my account was permanently blocked—despite providing my valid Driving License as proof of identity. Very Bad Experience.",
@@ -113,6 +125,30 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User's account was permanently blocked during verification despite submitting a valid driving license.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-18T09:44:49+00:00",
+          "language": "ar",
+          "raw_text": "خدمه عملاء سيئه متعمدين النصب وعدم الارجاع لازم صوره بطاقه وصوره شخصيه ولو فرضنا حطتهم يقلك غلط وغير مطابق اويرفض وتكلمهم تقدم طلب وبعد كام يوم يترفض ويقلك دخل البطاقه وصوره شخصيه تقله البرنامج مش قابل فيه مشكله يقلك نقدم طلب وكذالك لم تزهق او فتره الارجاع تفوت نصب من الاخر ويقلك سياسه شركه محدش يتعامل معاهم نصابين",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "facematch",
+          "severity": "critical",
+          "claude_summary": "User unable to return items due to repeated ID and selfie mismatch errors.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-18T09:00:17+00:00",
+          "language": "ar",
+          "raw_text": "التحديث الأخير غير صالح خصوصا عند طلب الإرجاع صعب جدا ويطلب بطاقة الهوية الشخصية وهذا الطلب يكثر من الشكوك حول هذا البرنامج 🤔🥺 لماذا يتم طلب البطاقة الشخصية للعملاء إذا كان لا يتم طلبها عند الشراء فلماذا تطلبوها عند الإرجاع",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User objects to requiring a national ID card during product returns.",
           "valify_scope": "true"
         },
         {
@@ -2038,9 +2074,9 @@
       ]
     },
     "Thndr": {
-      "total": 636,
+      "total": 640,
       "on_topic": 20,
-      "off_topic": 616,
+      "off_topic": 620,
       "reviews": [
         {
           "source": "play_store",
@@ -2285,9 +2321,9 @@
       ]
     },
     "Klivvr": {
-      "total": 388,
+      "total": 389,
       "on_topic": 28,
-      "off_topic": 360,
+      "off_topic": 361,
       "reviews": [
         {
           "source": "play_store",
@@ -2628,9 +2664,9 @@
       ]
     },
     "Rabbit": {
-      "total": 409,
+      "total": 411,
       "on_topic": 6,
-      "off_topic": 403,
+      "off_topic": 405,
       "reviews": [
         {
           "source": "play_store",
@@ -2707,9 +2743,9 @@
       ]
     },
     "ADIB": {
-      "total": 534,
+      "total": 539,
       "on_topic": 1,
-      "off_topic": 533,
+      "off_topic": 538,
       "reviews": [
         {
           "source": "play_store",
@@ -3016,9 +3052,9 @@
       ]
     },
     "Khazna": {
-      "total": 185,
+      "total": 186,
       "on_topic": 2,
-      "off_topic": 183,
+      "off_topic": 184,
       "reviews": [
         {
           "source": "play_store",
