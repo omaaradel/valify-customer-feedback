@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T20:01:32Z",
-  "total_rows": 24378,
+  "generated_at": "2026-12-08T18:59:19Z",
+  "total_rows": 24513,
   "clients": {
     "Amazon": {
-      "total": 19811,
-      "on_topic": 172,
-      "off_topic": 19639,
+      "total": 19970,
+      "on_topic": 173,
+      "off_topic": 19797,
       "reviews": [
         {
           "source": "play_store",
@@ -149,6 +149,18 @@
           "product_area": "nid_verification",
           "severity": "medium",
           "claude_summary": "User objects to requiring a national ID card during product returns.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-17T16:03:25+00:00",
+          "language": "en",
+          "raw_text": "app temporarily closed my new account as I was at the purchase screen. 20 minutes of address, debit,and log in info entered just to have the account suspended. I'm not showing ID thru a third party site just to purchase items thru this app. I will just shop elsewhere, and NOT deal with being treated like I'm doing something wrong.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User refuses to submit ID through a third-party site to purchase items and abandons app.",
           "valify_scope": "true"
         },
         {
@@ -2074,9 +2086,9 @@
       ]
     },
     "Thndr": {
-      "total": 640,
+      "total": 643,
       "on_topic": 20,
-      "off_topic": 620,
+      "off_topic": 623,
       "reviews": [
         {
           "source": "play_store",
@@ -2321,9 +2333,9 @@
       ]
     },
     "Klivvr": {
-      "total": 389,
+      "total": 397,
       "on_topic": 28,
-      "off_topic": 361,
+      "off_topic": 369,
       "reviews": [
         {
           "source": "play_store",
@@ -2664,9 +2676,9 @@
       ]
     },
     "Rabbit": {
-      "total": 411,
+      "total": 419,
       "on_topic": 6,
-      "off_topic": 405,
+      "off_topic": 413,
       "reviews": [
         {
           "source": "play_store",
@@ -2743,9 +2755,9 @@
       ]
     },
     "ADIB": {
-      "total": 539,
+      "total": 541,
       "on_topic": 1,
-      "off_topic": 538,
+      "off_topic": 540,
       "reviews": [
         {
           "source": "play_store",
