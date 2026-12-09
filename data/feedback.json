@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T18:59:19Z",
-  "total_rows": 24513,
+  "generated_at": "2026-12-09T21:24:49Z",
+  "total_rows": 24644,
   "clients": {
     "Amazon": {
-      "total": 19970,
-      "on_topic": 173,
-      "off_topic": 19797,
+      "total": 20195,
+      "on_topic": 176,
+      "off_topic": 20019,
       "reviews": [
         {
           "source": "play_store",
@@ -113,6 +113,42 @@
           "product_area": "onboarding_general",
           "severity": "critical",
           "claude_summary": "User unable to complete age verification step, customer service unhelpful.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-22T17:14:04+00:00",
+          "language": "en",
+          "raw_text": "Very bad experience with Amazon.eg. My order arrived with missing items, and customer service refused to refund my money unless I submitted my ID. as well as they refused to make complaint and closed the call. I don't trust Amazon anymore, and I don't recommend anyone to use Amazon.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User objects to ID submission requirement for item refund and customer support closing call.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-21T13:52:13+00:00",
+          "language": "ar",
+          "raw_text": "تجربة سيئة جدا .. حيث ان المنتج الذى اشتريته غير مطابق لشكله فى التطبيق .. والمقاس غير مظبوط. وعند طلب الارجاع لازم التحقق من الهوية الشخصية من خلال تصوير البطاقة الشخصية .. ثم يطلب منى التطبيق فتح الكاميرا لتصويرى انا شخصيا .. بالنسبة لى هذا طلب غير منطقى .. ولا يوجد احترام لخصوصية العميل .. ولم اجد هذا ابدا عند الارجاع على مواقع التسوق الاخرى مثل جوميا او نون",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User objects to taking photos of their ID and face during the return flow, citing privacy concerns.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "appstore",
+          "post_date": "2026-11-20T18:01:13+00:00",
+          "language": "en",
+          "raw_text": "Stupid cancellation: For the 6th or 7th time they cancel my order asking for my ID also provided several time\nAnd on top of that useless customer service can do nothing to fix it",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User complains that orders are repeatedly canceled despite submitting requested ID multiple times.",
           "valify_scope": "true"
         },
         {
@@ -2086,9 +2122,9 @@
       ]
     },
     "Thndr": {
-      "total": 643,
+      "total": 645,
       "on_topic": 20,
-      "off_topic": 623,
+      "off_topic": 625,
       "reviews": [
         {
           "source": "play_store",
@@ -2333,9 +2369,9 @@
       ]
     },
     "Klivvr": {
-      "total": 397,
+      "total": 406,
       "on_topic": 28,
-      "off_topic": 369,
+      "off_topic": 378,
       "reviews": [
         {
           "source": "play_store",
@@ -2676,9 +2712,9 @@
       ]
     },
     "Rabbit": {
-      "total": 419,
+      "total": 423,
       "on_topic": 6,
-      "off_topic": 413,
+      "off_topic": 417,
       "reviews": [
         {
           "source": "play_store",
@@ -2755,9 +2791,9 @@
       ]
     },
     "ADIB": {
-      "total": 541,
+      "total": 548,
       "on_topic": 1,
-      "off_topic": 540,
+      "off_topic": 547,
       "reviews": [
         {
           "source": "play_store",
@@ -2774,9 +2810,9 @@
       ]
     },
     "Midbank": {
-      "total": 338,
+      "total": 339,
       "on_topic": 19,
-      "off_topic": 319,
+      "off_topic": 320,
       "reviews": [
         {
           "source": "play_store",
@@ -3064,9 +3100,9 @@
       ]
     },
     "Khazna": {
-      "total": 186,
+      "total": 188,
       "on_topic": 2,
-      "off_topic": 184,
+      "off_topic": 186,
       "reviews": [
         {
           "source": "play_store",
