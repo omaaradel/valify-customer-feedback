@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T21:24:49Z",
-  "total_rows": 24644,
+  "generated_at": "2026-12-10T23:08:25Z",
+  "total_rows": 24764,
   "clients": {
     "Amazon": {
-      "total": 20195,
-      "on_topic": 176,
-      "off_topic": 20019,
+      "total": 20429,
+      "on_topic": 177,
+      "off_topic": 20252,
       "reviews": [
         {
           "source": "play_store",
@@ -101,6 +101,18 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User complains about being asked for personal identity data when requesting an item return.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-23T21:39:50+00:00",
+          "language": "en",
+          "raw_text": "can't log into my own account cuz two step verification doesn't work. then they want you to send a picture of yourself and license, GTFO of here with this BS you greedy POS company that wants to just sell our info and give us zero privacy. I'm about to just stick with eBay.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User is locked out of account and objects to submitting a selfie and ID photo for privacy reasons.",
           "valify_scope": "true"
         },
         {
@@ -2122,10 +2134,22 @@
       ]
     },
     "Thndr": {
-      "total": 645,
-      "on_topic": 20,
-      "off_topic": 625,
+      "total": 650,
+      "on_topic": 21,
+      "off_topic": 629,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-11-23T11:24:15+00:00",
+          "language": "en",
+          "raw_text": "Very complicated process to activate the account, over and over trials with failure. support tried to help but failed again and again.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User experienced repeated failures during account activation despite support assistance.",
+          "valify_scope": "unsure"
+        },
         {
           "source": "play_store",
           "post_date": "2026-11-16T12:40:39+00:00",
@@ -2369,9 +2393,9 @@
       ]
     },
     "Klivvr": {
-      "total": 406,
+      "total": 412,
       "on_topic": 28,
-      "off_topic": 378,
+      "off_topic": 384,
       "reviews": [
         {
           "source": "play_store",
@@ -2712,9 +2736,9 @@
       ]
     },
     "Rabbit": {
-      "total": 423,
+      "total": 425,
       "on_topic": 6,
-      "off_topic": 417,
+      "off_topic": 419,
       "reviews": [
         {
           "source": "play_store",
@@ -2791,9 +2815,9 @@
       ]
     },
     "ADIB": {
-      "total": 548,
+      "total": 557,
       "on_topic": 1,
-      "off_topic": 547,
+      "off_topic": 556,
       "reviews": [
         {
           "source": "play_store",
@@ -2810,9 +2834,9 @@
       ]
     },
     "Midbank": {
-      "total": 339,
+      "total": 342,
       "on_topic": 19,
-      "off_topic": 320,
+      "off_topic": 323,
       "reviews": [
         {
           "source": "play_store",
@@ -3100,9 +3124,9 @@
       ]
     },
     "Khazna": {
-      "total": 188,
+      "total": 189,
       "on_topic": 2,
-      "off_topic": 186,
+      "off_topic": 187,
       "reviews": [
         {
           "source": "play_store",
