@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-12T22:46:47Z",
-  "total_rows": 4424,
+  "generated_at": "2026-12-13T21:58:28Z",
+  "total_rows": 4567,
   "clients": {
     "Amazon": {
-      "total": 2551,
-      "on_topic": 181,
-      "off_topic": 2370,
+      "total": 2742,
+      "on_topic": 186,
+      "off_topic": 2556,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-02T06:09:32+00:00",
+          "language": "ar",
+          "raw_text": "سياسات جديده تخلينا منتعاملش مع امازون تاني اطلاقا إذا السلعه موصلتش أو وصلت غلط وحبيت تسترد فلوسك أو استبدالها فبيجبروك على سياسات تتعدى على خصوصيتك بيطلب صوره البطاقه وصوره شخصيه اللي في زمن الذكاء الاصطناعي اللي احيانا بيشتغل الصور ناس كتير بترفض ارسال الصور الشخصيه ومنهم انا و دي حاجات مش بتتطلب حتا في البنوك والموضوع بقا سئ جدا",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User objects to providing national ID and personal photo for Amazon returns due to privacy concerns.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-01T15:49:43+00:00",
+          "language": "en",
+          "raw_text": "Awful experience, been permanently suspended for a reason that makes no sense at all and is provable as a lie. Seems strange that just after I refused to send my driving licence and passport details to a random company in the USA that Amazon insisted I do else they would refuse all refunds I have now lost all books, audiobooks guarantees on products purchased through Amazon. I have also no access to my account so the £200+ of items I had returned I have no way of chasing or getting my money back",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User's account was suspended after refusing to upload ID and passport details for return refunds.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-01T13:41:03+00:00",
+          "language": "ar",
+          "raw_text": "سياسات جديده مش احسن حاجه خالص عند الطلب ودفع الفلوس لا يطلب منك اي شئ الا الفلوس وإذا السلعه موصلتش وحبيت تسترد فلوسك سياسات مش احسن حاجه بيطلب صوره البطاقه وصوره شخصيه وحاجات مش بتتطلب حتا في البنوك والموضوع بقا معقد جدا",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User complains about requiring national ID and selfie photo to process refund requests.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-01T11:56:09+00:00",
+          "language": "ar",
+          "raw_text": "حصل معايا فعلا الاسبوع ده محدش يطلب من امازون امازون يوصلك الطلب غلط تيجي ترجع وتسترد الطلب يطلب منك صوره البطاقه وش وظهر وبعدها يطلب منك صوره الوجه بصمة الوجه صورة باصص للامام و باصص يمين و باصص شمال و باصص فوق و باصص تحت و لما رفضته ما بيرضوش يردوا الفلوس انا طلبت الاوردر بحسابي في امازون و كلمة السر بتاعتي و بالفيزا من غير صورة بطاقة و لا صورة وجه و الاسترداد بنفس الحساب و الفيزا ليه صورة بطاقة و الوجه اجبروني عليه للاسترداد رغم رفضي و عملي طلب لإلغاؤه وقالوا لغوه ومتلغاش واجبروني للاسترداد",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "liveness_detection",
+          "severity": "critical",
+          "claude_summary": "User objects to mandatory national ID photo and face liveness verification required for item return and refund.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-01T00:48:23+00:00",
@@ -17,6 +65,18 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User cannot take a photo of their driver's license due to camera permission/capture bug blocking purchases.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-11-30T16:08:52+00:00",
+          "language": "ar",
+          "raw_text": "زبالة .. اولا في حد عاقل يطلب صورة البطاقة لارجاع منتج انتم اوصلتموه مخالف للمطلوب .. سعر الكالمات اصبح على العميل رغم انكم المخطؤن باستمرار لا اعرف لماذا .. كمية اخطاء في المنتجات المطلوبة اصبحت كتيرة .. خدمة العملاء كتير منهم مش فاهمين حاجة و مش محترمين. انتم تقضون على سمعة امازون في مصر",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User complains about Amazon requiring a national ID photo to return an incorrect item.",
           "valify_scope": "true"
         },
         {
@@ -2182,9 +2242,9 @@
       ]
     },
     "Thndr": {
-      "total": 69,
+      "total": 72,
       "on_topic": 21,
-      "off_topic": 48,
+      "off_topic": 51,
       "reviews": [
         {
           "source": "play_store",
@@ -2441,10 +2501,22 @@
       ]
     },
     "Klivvr": {
-      "total": 78,
-      "on_topic": 28,
-      "off_topic": 50,
+      "total": 86,
+      "on_topic": 29,
+      "off_topic": 57,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-11-30T22:52:09+00:00",
+          "language": "ar",
+          "raw_text": "برنامج فاشل هو والقائمين عليه رفض من غير سبب وخدمه عملاء فاشله",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User complains about account rejection without explanation and unhelpful customer service.",
+          "valify_scope": "unsure"
+        },
         {
           "source": "play_store",
           "post_date": "2026-11-16T08:46:44+00:00",
@@ -2784,9 +2856,9 @@
       ]
     },
     "Rabbit": {
-      "total": 37,
+      "total": 39,
       "on_topic": 6,
-      "off_topic": 31,
+      "off_topic": 33,
       "reviews": [
         {
           "source": "play_store",
@@ -2863,9 +2935,9 @@
       ]
     },
     "ADIB": {
-      "total": 56,
+      "total": 66,
       "on_topic": 1,
-      "off_topic": 55,
+      "off_topic": 65,
       "reviews": [
         {
           "source": "play_store",
@@ -2882,9 +2954,9 @@
       ]
     },
     "Midbank": {
-      "total": 29,
+      "total": 32,
       "on_topic": 19,
-      "off_topic": 10,
+      "off_topic": 13,
       "reviews": [
         {
           "source": "play_store",
@@ -3172,9 +3244,9 @@
       ]
     },
     "Khazna": {
-      "total": 20,
+      "total": 23,
       "on_topic": 2,
-      "off_topic": 18,
+      "off_topic": 21,
       "reviews": [
         {
           "source": "play_store",
