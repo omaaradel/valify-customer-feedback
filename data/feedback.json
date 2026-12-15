@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-13T21:58:28Z",
-  "total_rows": 4567,
+  "generated_at": "2026-12-15T02:07:02Z",
+  "total_rows": 4725,
   "clients": {
     "Amazon": {
-      "total": 2742,
-      "on_topic": 186,
-      "off_topic": 2556,
+      "total": 2923,
+      "on_topic": 190,
+      "off_topic": 2733,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-04T10:36:01+00:00",
+          "language": "en",
+          "raw_text": "Had to take photo if ID for ordering something. Which is fine. If the in built camera even allowed you to focus at all. You cant upload photos and have to use their camera for this. It doesn't focus. At all. Then the app will complain about the ID being too blury. Then let us focus with you camera option!!",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "In-app camera fails to focus during ID photo capture, causing blurry ID rejection.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-04T09:05:11+00:00",
+          "language": "en",
+          "raw_text": "after downloading the app , which at one point I uploaded my DL , current and all info correct , just to find N email showing concern about ID myself after making a purchase and put my order on hold waiting for my proof of my master charge debit card . now I did overed that n an email , then told not only to upload my DL again. and that's after verifying my card first , that id have to wait another 24 hours for appeared to be re-verification . At that,I was done,I got the point y'all !!",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User abandoned purchase after repeated driver's license re-upload requests and verification delays.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-03T17:07:19+00:00",
+          "language": "ar",
+          "raw_text": "دلوقتي امازون عاليات المنتجات بقت بالبطاقه واللي عايز يطلب ومش معي غير فلوس نقديه يطلب ازاي بقى سئ",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User complains about mandatory National ID requirement for high-value items when paying cash.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-02T18:53:55+00:00",
+          "language": "ar",
+          "raw_text": "تعديل للتقيم السابق وكان خمس نجوم وبعد استخدام اكثر من عشر سنوات للتطبيق وفى الفترة الاخيرة بعد عمل عدة عمليات شراء ويتم الالغاء بدون طلب وبعد محاولة عمل ارجاع لمنتج تالف ويطلب التحقق وأقوم باتباع الخطوات ولا يتم التحقق وبعد محاولات عديدة مع خدمة العملاء بدون حل المشكلة اصبح التطبيق معقد وخدمة العملاء يعلجون المشكلة بالكلام المعسول والشعر والا يفقهون الحل للمشاكل على العموم شكر لأمازون حتى 2024 وبعد ها من سئ الى اسوء",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User reports identity verification failing during damaged item return flow despite multiple attempts.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-02T06:09:32+00:00",
@@ -2242,9 +2290,9 @@
       ]
     },
     "Thndr": {
-      "total": 72,
+      "total": 75,
       "on_topic": 21,
-      "off_topic": 51,
+      "off_topic": 54,
       "reviews": [
         {
           "source": "play_store",
@@ -2501,9 +2549,9 @@
       ]
     },
     "Klivvr": {
-      "total": 86,
+      "total": 87,
       "on_topic": 29,
-      "off_topic": 57,
+      "off_topic": 58,
       "reviews": [
         {
           "source": "play_store",
@@ -2935,9 +2983,9 @@
       ]
     },
     "ADIB": {
-      "total": 66,
+      "total": 70,
       "on_topic": 1,
-      "off_topic": 65,
+      "off_topic": 69,
       "reviews": [
         {
           "source": "play_store",
@@ -3244,9 +3292,9 @@
       ]
     },
     "Khazna": {
-      "total": 23,
+      "total": 24,
       "on_topic": 2,
-      "off_topic": 21,
+      "off_topic": 22,
       "reviews": [
         {
           "source": "play_store",
