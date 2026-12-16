@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-15T02:07:02Z",
-  "total_rows": 4725,
+  "generated_at": "2026-12-16T02:56:33Z",
+  "total_rows": 4879,
   "clients": {
     "Amazon": {
-      "total": 2923,
-      "on_topic": 190,
-      "off_topic": 2733,
+      "total": 3162,
+      "on_topic": 196,
+      "off_topic": 2966,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-06T18:17:05+00:00",
+          "language": "en",
+          "raw_text": "Absolutely Pathetic system. Its been more than a week and still I am unable to place order. 3 times verification is Done but still no success",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User unable to place order despite completing verification three times.",
+          "valify_scope": "unsure"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-05T11:40:10+00:00",
+          "language": "en",
+          "raw_text": "The app works pretty well, but I have marked down to 1 star, as there is no way to pre-verify your age with ID, and the live camera settings do not allow you to take a sharp enough image for ID verification for blades/alcohol etc, despite pictures I take with the phone camera being very sharp. there should be an option on your account details to pre-verify, or there should be an option to upload a preexisting photo of ID.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User reports blurry live camera photos during ID verification and asks for gallery upload options.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-05T05:05:14+00:00",
+          "language": "en",
+          "raw_text": "I'm being blocked from shopping in Amazon because they're suspecting an 'unusual' activity with my purchase (a car battery jumpstarter). I had to supply my identification which will take 3 business days to verify. What? 3 business days? What the fork Amazon is spending BILLIONS on AI on? That process should be instant. Very disappointed.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User is blocked from shopping due to a slow 3-day verification process after submitting identification.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-04T16:19:09+00:00",
+          "language": "ar",
+          "raw_text": "الاوردر جالي فيه غلط و مش اول مره ولازم أحط بطاقتي ةو بيناتي كلها ليه مش فاهمه",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User objects to providing national ID details to resolve an incorrect order.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-04T10:36:01+00:00",
@@ -29,6 +77,30 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User abandoned purchase after repeated driver's license re-upload requests and verification delays.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-03T20:15:26+00:00",
+          "language": "ar",
+          "raw_text": "أسوأ سياسة تسليم وارتجاع طلبيات، مندوب الشركة الحقيره دي قام بتصوير ابني الصغير داخل المنزل عندما استلم منه الطلبيه وذلك رغماً عن إرادتي و دون علمي بهذا الإجراء و بدون تبليغي من المندوب مما عرضني لإنتهاك صارخ لخصوصيتي و امان أسرتي وغير مسموح لهذا الشخص ان يصوره رغم عن ارادته. ثانياً عند قيامي بعمل طلب إرتجاع طلبوا من تصوير بطاقة هويتي الشخصية بحجة ايقاف اي محاولة احتيال محتمله وهذا اختراق تام لخصوصية بياناتي الشخصية. انت أسوأ شركة ممكن التعامل معها و أشك انكم تتعاملون مع اجهزة مخابرات مُعاديه 🇪",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User strongly objects to photographing national ID during item return, citing privacy concerns.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-03T19:12:12+00:00",
+          "language": "en",
+          "raw_text": "Did not understand the reason you neededall this.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "low",
+          "claude_summary": "User questions the necessity of the extensive information or documents requested.",
           "valify_scope": "true"
         },
         {
@@ -2290,9 +2362,9 @@
       ]
     },
     "Thndr": {
-      "total": 75,
+      "total": 77,
       "on_topic": 21,
-      "off_topic": 54,
+      "off_topic": 56,
       "reviews": [
         {
           "source": "play_store",
@@ -2549,9 +2621,9 @@
       ]
     },
     "Klivvr": {
-      "total": 87,
+      "total": 91,
       "on_topic": 29,
-      "off_topic": 58,
+      "off_topic": 62,
       "reviews": [
         {
           "source": "play_store",
@@ -2904,9 +2976,9 @@
       ]
     },
     "Rabbit": {
-      "total": 39,
+      "total": 43,
       "on_topic": 6,
-      "off_topic": 33,
+      "off_topic": 37,
       "reviews": [
         {
           "source": "play_store",
@@ -2983,9 +3055,9 @@
       ]
     },
     "ADIB": {
-      "total": 70,
+      "total": 75,
       "on_topic": 1,
-      "off_topic": 69,
+      "off_topic": 74,
       "reviews": [
         {
           "source": "play_store",
@@ -3002,9 +3074,9 @@
       ]
     },
     "Midbank": {
-      "total": 32,
+      "total": 33,
       "on_topic": 19,
-      "off_topic": 13,
+      "off_topic": 14,
       "reviews": [
         {
           "source": "play_store",
@@ -3292,9 +3364,9 @@
       ]
     },
     "Khazna": {
-      "total": 24,
+      "total": 29,
       "on_topic": 2,
-      "off_topic": 22,
+      "off_topic": 27,
       "reviews": [
         {
           "source": "play_store",
