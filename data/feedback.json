@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T17:42:09Z",
-  "total_rows": 4960,
+  "generated_at": "2026-12-17T13:42:50Z",
+  "total_rows": 5087,
   "clients": {
     "Amazon": {
-      "total": 3348,
-      "on_topic": 198,
-      "off_topic": 3150,
+      "total": 3456,
+      "on_topic": 199,
+      "off_topic": 3257,
       "reviews": [
         {
           "source": "play_store",
@@ -18,6 +18,18 @@
           "severity": "critical",
           "claude_summary": "User reports camera focus failure when attempting to take a photo of ID for verification.",
           "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-07T05:05:30+00:00",
+          "language": "en",
+          "raw_text": "something changed. Cannot initiate returns. goes through 2 questions but cannot go any further to finish return. Apparently the return portion of the app is \"Powered by AI\".",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "onboarding_general",
+          "severity": "critical",
+          "claude_summary": "User is unable to complete the return process after getting stuck on initial questions.",
+          "valify_scope": "unsure"
         },
         {
           "source": "play_store",
@@ -2386,9 +2398,9 @@
       ]
     },
     "Thndr": {
-      "total": 80,
+      "total": 86,
       "on_topic": 21,
-      "off_topic": 59,
+      "off_topic": 65,
       "reviews": [
         {
           "source": "play_store",
@@ -2645,9 +2657,9 @@
       ]
     },
     "Klivvr": {
-      "total": 94,
+      "total": 100,
       "on_topic": 29,
-      "off_topic": 65,
+      "off_topic": 71,
       "reviews": [
         {
           "source": "play_store",
@@ -3000,9 +3012,9 @@
       ]
     },
     "Rabbit": {
-      "total": 46,
+      "total": 48,
       "on_topic": 6,
-      "off_topic": 40,
+      "off_topic": 42,
       "reviews": [
         {
           "source": "play_store",
@@ -3098,9 +3110,9 @@
       ]
     },
     "Midbank": {
-      "total": 34,
+      "total": 35,
       "on_topic": 19,
-      "off_topic": 15,
+      "off_topic": 16,
       "reviews": [
         {
           "source": "play_store",
@@ -3388,9 +3400,9 @@
       ]
     },
     "Khazna": {
-      "total": 31,
+      "total": 33,
       "on_topic": 2,
-      "off_topic": 29,
+      "off_topic": 31,
       "reviews": [
         {
           "source": "play_store",
