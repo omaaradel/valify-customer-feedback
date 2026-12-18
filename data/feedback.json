@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T13:42:50Z",
-  "total_rows": 5087,
+  "generated_at": "2026-12-18T13:13:36Z",
+  "total_rows": 5252,
   "clients": {
     "Amazon": {
-      "total": 3456,
-      "on_topic": 199,
-      "off_topic": 3257,
+      "total": 3523,
+      "on_topic": 200,
+      "off_topic": 3323,
       "reviews": [
         {
           "source": "play_store",
@@ -30,6 +30,18 @@
           "severity": "critical",
           "claude_summary": "User is unable to complete the return process after getting stuck on initial questions.",
           "valify_scope": "unsure"
+        },
+        {
+          "source": "appstore",
+          "post_date": "2026-12-06T22:19:20+00:00",
+          "language": "ar",
+          "raw_text": "سياسة الاسترجاع والاستبدال مصر: التطبيق في مصر بعد اخر تحديث لا يسمح بإسترجاع المنتجات للأجانب حتى ولو كانت مكسوره او وصل اوردر خاطئ بسبب طلبهم اثبات هوية وطريقة الاثبات ترفض المستندات التي تحتوي جواز سفر اجنبي وخدمة العملاء ليس لديهم حلول",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "ID verification for Amazon returns in Egypt rejects foreign passports, preventing returns.",
+          "valify_scope": "true"
         },
         {
           "source": "play_store",
@@ -2398,9 +2410,9 @@
       ]
     },
     "Thndr": {
-      "total": 86,
+      "total": 88,
       "on_topic": 21,
-      "off_topic": 65,
+      "off_topic": 67,
       "reviews": [
         {
           "source": "play_store",
@@ -3400,9 +3412,9 @@
       ]
     },
     "Khazna": {
-      "total": 33,
+      "total": 34,
       "on_topic": 2,
-      "off_topic": 31,
+      "off_topic": 32,
       "reviews": [
         {
           "source": "play_store",
