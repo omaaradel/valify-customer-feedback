@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T13:13:36Z",
-  "total_rows": 5252,
+  "generated_at": "2026-12-19T12:37:47Z",
+  "total_rows": 5429,
   "clients": {
     "Amazon": {
-      "total": 3523,
+      "total": 3553,
       "on_topic": 200,
-      "off_topic": 3323,
+      "off_topic": 3353,
       "reviews": [
         {
           "source": "play_store",
@@ -2410,10 +2410,22 @@
       ]
     },
     "Thndr": {
-      "total": 88,
-      "on_topic": 21,
+      "total": 89,
+      "on_topic": 22,
       "off_topic": 67,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-07T08:06:47+00:00",
+          "language": "ar",
+          "raw_text": "ممل ومعقد",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "medium",
+          "claude_summary": "User describes the experience as boring and complicated.",
+          "valify_scope": "unsure"
+        },
         {
           "source": "play_store",
           "post_date": "2026-11-23T11:24:15+00:00",
@@ -3024,9 +3036,9 @@
       ]
     },
     "Rabbit": {
-      "total": 48,
+      "total": 52,
       "on_topic": 6,
-      "off_topic": 42,
+      "off_topic": 46,
       "reviews": [
         {
           "source": "play_store",
@@ -3103,9 +3115,9 @@
       ]
     },
     "ADIB": {
-      "total": 77,
+      "total": 82,
       "on_topic": 1,
-      "off_topic": 76,
+      "off_topic": 81,
       "reviews": [
         {
           "source": "play_store",
@@ -3122,9 +3134,9 @@
       ]
     },
     "Midbank": {
-      "total": 35,
+      "total": 36,
       "on_topic": 19,
-      "off_topic": 16,
+      "off_topic": 17,
       "reviews": [
         {
           "source": "play_store",
@@ -3412,9 +3424,9 @@
       ]
     },
     "Khazna": {
-      "total": 34,
+      "total": 37,
       "on_topic": 2,
-      "off_topic": 32,
+      "off_topic": 35,
       "reviews": [
         {
           "source": "play_store",
