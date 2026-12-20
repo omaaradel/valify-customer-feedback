@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-19T12:37:47Z",
-  "total_rows": 5429,
+  "generated_at": "2026-12-20T12:42:47Z",
+  "total_rows": 5612,
   "clients": {
     "Amazon": {
-      "total": 3553,
-      "on_topic": 200,
-      "off_topic": 3353,
+      "total": 3713,
+      "on_topic": 201,
+      "off_topic": 3512,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-12T09:24:22+00:00",
+          "language": "en",
+          "raw_text": "how many times do I have to verify who the f I am in one FN day? I'm sick and tired of this app keeps locking me out of my fire stick just because I tried to order something on the Amazon app. frustrated as hell omg now my account is closed what the hell people! I send you all the documentation you ask for and you still close my account. nice thanks for nothing",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User faces repeated identity verification prompts and account closure despite submitting documentation.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-07T16:53:12+00:00",
@@ -2410,9 +2422,9 @@
       ]
     },
     "Thndr": {
-      "total": 89,
+      "total": 91,
       "on_topic": 22,
-      "off_topic": 67,
+      "off_topic": 69,
       "reviews": [
         {
           "source": "play_store",
@@ -2681,9 +2693,9 @@
       ]
     },
     "Klivvr": {
-      "total": 100,
+      "total": 102,
       "on_topic": 29,
-      "off_topic": 71,
+      "off_topic": 73,
       "reviews": [
         {
           "source": "play_store",
@@ -3036,9 +3048,9 @@
       ]
     },
     "Rabbit": {
-      "total": 52,
+      "total": 54,
       "on_topic": 6,
-      "off_topic": 46,
+      "off_topic": 48,
       "reviews": [
         {
           "source": "play_store",
@@ -3115,9 +3127,9 @@
       ]
     },
     "ADIB": {
-      "total": 82,
+      "total": 85,
       "on_topic": 1,
-      "off_topic": 81,
+      "off_topic": 84,
       "reviews": [
         {
           "source": "play_store",
@@ -3424,9 +3436,9 @@
       ]
     },
     "Khazna": {
-      "total": 37,
+      "total": 38,
       "on_topic": 2,
-      "off_topic": 35,
+      "off_topic": 36,
       "reviews": [
         {
           "source": "play_store",
