@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T15:30:28Z",
-  "total_rows": 5789,
+  "generated_at": "2026-12-22T14:42:22Z",
+  "total_rows": 5929,
   "clients": {
     "Amazon": {
-      "total": 3713,
+      "total": 3743,
       "on_topic": 201,
-      "off_topic": 3512,
+      "off_topic": 3542,
       "reviews": [
         {
           "source": "play_store",
