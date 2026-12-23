@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T14:42:22Z",
-  "total_rows": 5929,
+  "generated_at": "2026-12-23T14:24:58Z",
+  "total_rows": 6078,
   "clients": {
     "Amazon": {
-      "total": 3743,
+      "total": 3837,
       "on_topic": 201,
-      "off_topic": 3542,
+      "off_topic": 3636,
       "reviews": [
         {
           "source": "play_store",
@@ -3146,9 +3146,9 @@
       ]
     },
     "Midbank": {
-      "total": 36,
+      "total": 37,
       "on_topic": 19,
-      "off_topic": 17,
+      "off_topic": 18,
       "reviews": [
         {
           "source": "play_store",
