@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-23T14:24:58Z",
-  "total_rows": 6078,
+  "generated_at": "2026-12-24T14:29:02Z",
+  "total_rows": 6202,
   "clients": {
     "Amazon": {
-      "total": 3837,
-      "on_topic": 201,
-      "off_topic": 3636,
+      "total": 3960,
+      "on_topic": 203,
+      "off_topic": 3757,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-15T13:18:11+00:00",
+          "language": "en",
+          "raw_text": "if you don't have a passport or driving license you can't purchase a knife. Not everyone has these other id should be able to use.",
+          "sentiment": "negative",
+          "feedback_type": "feature_request",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User requests accepting other forms of ID for purchasing restricted items.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-12T09:24:22+00:00",
@@ -17,6 +29,18 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User faces repeated identity verification prompts and account closure despite submitting documentation.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-09T12:13:22+00:00",
+          "language": "en",
+          "raw_text": "I have spent thousands through the years, ordering/buying for elderly people who are too fearful to input all their details online, because they are told not to, but Amazon now, placing infringing on right to privacy over actually making money.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "onboarding_general",
+          "severity": "high",
+          "claude_summary": "User objects to mandatory personal detail entry citing privacy concerns for elderly shoppers.",
           "valify_scope": "true"
         },
         {
@@ -2422,9 +2446,9 @@
       ]
     },
     "Thndr": {
-      "total": 91,
+      "total": 92,
       "on_topic": 22,
-      "off_topic": 69,
+      "off_topic": 70,
       "reviews": [
         {
           "source": "play_store",
@@ -2693,9 +2717,9 @@
       ]
     },
     "Klivvr": {
-      "total": 102,
+      "total": 105,
       "on_topic": 29,
-      "off_topic": 73,
+      "off_topic": 76,
       "reviews": [
         {
           "source": "play_store",
@@ -3048,9 +3072,9 @@
       ]
     },
     "Rabbit": {
-      "total": 54,
+      "total": 55,
       "on_topic": 6,
-      "off_topic": 48,
+      "off_topic": 49,
       "reviews": [
         {
           "source": "play_store",
@@ -3127,9 +3151,9 @@
       ]
     },
     "ADIB": {
-      "total": 85,
+      "total": 87,
       "on_topic": 1,
-      "off_topic": 84,
+      "off_topic": 86,
       "reviews": [
         {
           "source": "play_store",
