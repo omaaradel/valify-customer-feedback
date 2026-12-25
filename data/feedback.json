@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T14:29:02Z",
-  "total_rows": 6202,
+  "generated_at": "2026-12-25T14:22:00Z",
+  "total_rows": 6322,
   "clients": {
     "Amazon": {
-      "total": 3960,
-      "on_topic": 203,
-      "off_topic": 3757,
+      "total": 4124,
+      "on_topic": 205,
+      "off_topic": 3919,
       "reviews": [
         {
           "source": "play_store",
@@ -29,6 +29,30 @@
           "product_area": "nid_verification",
           "severity": "critical",
           "claude_summary": "User faces repeated identity verification prompts and account closure despite submitting documentation.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-10T15:38:14+00:00",
+          "language": "en",
+          "raw_text": "after years of good service, my last order was actually not the one that i ordered, i ordered a unipin set of pens and i received 6 pens loosely thrown on an amazon package, and they are duplicates so i tried to request a replacement through the app and over the phone and it requires id scan and face scan, apart from the fact that I'm not comfortable with providing this information, it also failed to scan, I'll stop using your service, you make it difficult to contact CS or return a wrong order",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "ID and face scan failed when requesting an item replacement during the return process.",
+          "valify_scope": "true"
+        },
+        {
+          "source": "play_store",
+          "post_date": "2026-12-10T13:38:07+00:00",
+          "language": "en",
+          "raw_text": "I have been waiting for my refund it has been over 60 days , & there is no response from Amazon, worst customer service they asked me to upload my id, I did multiple times but there is no response & they informed me my account is handled my some team ,& I'm done with appeal form but still there is no response",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User uploaded ID multiple times for a refund appeal but received no response.",
           "valify_scope": "true"
         },
         {
@@ -2446,9 +2470,9 @@
       ]
     },
     "Thndr": {
-      "total": 92,
+      "total": 98,
       "on_topic": 22,
-      "off_topic": 70,
+      "off_topic": 76,
       "reviews": [
         {
           "source": "play_store",
@@ -2717,9 +2741,9 @@
       ]
     },
     "Klivvr": {
-      "total": 105,
+      "total": 107,
       "on_topic": 29,
-      "off_topic": 76,
+      "off_topic": 78,
       "reviews": [
         {
           "source": "play_store",
@@ -3151,9 +3175,9 @@
       ]
     },
     "ADIB": {
-      "total": 87,
+      "total": 90,
       "on_topic": 1,
-      "off_topic": 86,
+      "off_topic": 89,
       "reviews": [
         {
           "source": "play_store",
@@ -3170,9 +3194,9 @@
       ]
     },
     "Midbank": {
-      "total": 37,
+      "total": 39,
       "on_topic": 19,
-      "off_topic": 18,
+      "off_topic": 20,
       "reviews": [
         {
           "source": "play_store",
@@ -3460,9 +3484,9 @@
       ]
     },
     "Khazna": {
-      "total": 38,
+      "total": 41,
       "on_topic": 2,
-      "off_topic": 36,
+      "off_topic": 39,
       "reviews": [
         {
           "source": "play_store",
