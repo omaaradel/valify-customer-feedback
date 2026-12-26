@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-25T14:22:00Z",
-  "total_rows": 6322,
+  "generated_at": "2026-12-26T13:44:30Z",
+  "total_rows": 6439,
   "clients": {
     "Amazon": {
-      "total": 4124,
-      "on_topic": 205,
-      "off_topic": 3919,
+      "total": 4301,
+      "on_topic": 206,
+      "off_topic": 4095,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-21T08:20:24+00:00",
+          "language": "en",
+          "raw_text": "The orders we receive are damaged and do not match the product photos. It seems Amazon does not check the quality of the goods. Furthermore, to return items, they demand photos of official documents and require identity verification through an app that takes a personal photo of you—it is truly frustrating.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "high",
+          "claude_summary": "User frustrated by requirement of document photos and selfie verification to return items.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-15T13:18:11+00:00",
@@ -3484,9 +3496,9 @@
       ]
     },
     "Khazna": {
-      "total": 41,
+      "total": 44,
       "on_topic": 2,
-      "off_topic": 39,
+      "off_topic": 42,
       "reviews": [
         {
           "source": "play_store",
