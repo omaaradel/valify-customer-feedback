@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T13:44:30Z",
-  "total_rows": 6439,
+  "generated_at": "2026-12-27T13:50:56Z",
+  "total_rows": 6566,
   "clients": {
     "Amazon": {
-      "total": 4301,
+      "total": 4442,
       "on_topic": 206,
-      "off_topic": 4095,
+      "off_topic": 4236,
       "reviews": [
         {
           "source": "play_store",
@@ -2482,9 +2482,9 @@
       ]
     },
     "Thndr": {
-      "total": 98,
+      "total": 105,
       "on_topic": 22,
-      "off_topic": 76,
+      "off_topic": 83,
       "reviews": [
         {
           "source": "play_store",
@@ -2753,9 +2753,9 @@
       ]
     },
     "Klivvr": {
-      "total": 107,
+      "total": 115,
       "on_topic": 29,
-      "off_topic": 78,
+      "off_topic": 86,
       "reviews": [
         {
           "source": "play_store",
@@ -3108,9 +3108,9 @@
       ]
     },
     "Rabbit": {
-      "total": 55,
+      "total": 60,
       "on_topic": 6,
-      "off_topic": 49,
+      "off_topic": 54,
       "reviews": [
         {
           "source": "play_store",
@@ -3187,9 +3187,9 @@
       ]
     },
     "ADIB": {
-      "total": 90,
+      "total": 96,
       "on_topic": 1,
-      "off_topic": 89,
+      "off_topic": 95,
       "reviews": [
         {
           "source": "play_store",
@@ -3496,10 +3496,22 @@
       ]
     },
     "Khazna": {
-      "total": 44,
-      "on_topic": 2,
-      "off_topic": 42,
+      "total": 47,
+      "on_topic": 3,
+      "off_topic": 44,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-09T22:18:07+00:00",
+          "language": "ar",
+          "raw_text": "تطبيق جميل جدا جدا والله بس للاسف واقف معايا بقالي خمس شهور كنت بكلم خدمه العملاء اكتر من مره فى اليوم والتطبيق شغال مع ناس جنبى انا مالى فى ناس ملتزمه وناس مش ملتزمه مش كلنا زى بعض وحولت نغير الرقم أتصورت اكتر من خمسين صوره برقم القومي ورقم الفون الجديد ومع ذلك عملت ٥نجوت لان هو اللى بيجى عليه المرتب بتاعى وغيره كده ان ده اول كارت بنكى ائتماني ليا فلازم يكون ليه وضعه شويه معايا",
+          "sentiment": "negative",
+          "feedback_type": "bug",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User complains their account remains blocked after taking over 50 photos with their national ID.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-08-22T05:52:04+00:00",
