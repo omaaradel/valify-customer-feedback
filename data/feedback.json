@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-29T15:48:48Z",
-  "total_rows": 6801,
+  "generated_at": "2026-12-30T14:51:06Z",
+  "total_rows": 6925,
   "clients": {
     "Amazon": {
-      "total": 4736,
-      "on_topic": 206,
-      "off_topic": 4530,
+      "total": 4874,
+      "on_topic": 207,
+      "off_topic": 4667,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-22T09:15:27+00:00",
+          "language": "en",
+          "raw_text": "amazon appstore asking for digital ID to download apps, ridiculous.",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "medium",
+          "claude_summary": "User complains about being asked for a digital ID to download apps.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-21T08:20:24+00:00",
@@ -2482,9 +2494,9 @@
       ]
     },
     "Thndr": {
-      "total": 105,
+      "total": 114,
       "on_topic": 22,
-      "off_topic": 83,
+      "off_topic": 92,
       "reviews": [
         {
           "source": "play_store",
@@ -2753,9 +2765,9 @@
       ]
     },
     "Klivvr": {
-      "total": 115,
+      "total": 124,
       "on_topic": 29,
-      "off_topic": 86,
+      "off_topic": 95,
       "reviews": [
         {
           "source": "play_store",
@@ -3108,9 +3120,9 @@
       ]
     },
     "Rabbit": {
-      "total": 60,
+      "total": 69,
       "on_topic": 6,
-      "off_topic": 54,
+      "off_topic": 63,
       "reviews": [
         {
           "source": "play_store",
@@ -3187,9 +3199,9 @@
       ]
     },
     "ADIB": {
-      "total": 99,
+      "total": 102,
       "on_topic": 1,
-      "off_topic": 98,
+      "off_topic": 101,
       "reviews": [
         {
           "source": "play_store",
@@ -3496,9 +3508,9 @@
       ]
     },
     "Khazna": {
-      "total": 48,
+      "total": 50,
       "on_topic": 3,
-      "off_topic": 45,
+      "off_topic": 47,
       "reviews": [
         {
           "source": "play_store",
