@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-30T14:51:06Z",
-  "total_rows": 6925,
+  "generated_at": "2026-12-31T15:21:00Z",
+  "total_rows": 7060,
   "clients": {
     "Amazon": {
-      "total": 4874,
-      "on_topic": 207,
-      "off_topic": 4667,
+      "total": 4984,
+      "on_topic": 208,
+      "off_topic": 4776,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-25T17:19:04+00:00",
+          "language": "en",
+          "raw_text": "Buying presents? Give them all your info. Literally can't buy anything without them asking for more permissions and locking you out of your account if you don't give it to them. Then require a government ID. What app did I sign up for?",
+          "sentiment": "negative",
+          "feedback_type": "ux_friction",
+          "product_area": "nid_verification",
+          "severity": "critical",
+          "claude_summary": "User complains about account locks and being forced to provide a government ID to make purchases.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-12-22T09:15:27+00:00",
@@ -2765,9 +2777,9 @@
       ]
     },
     "Klivvr": {
-      "total": 124,
+      "total": 125,
       "on_topic": 29,
-      "off_topic": 95,
+      "off_topic": 96,
       "reviews": [
         {
           "source": "play_store",
@@ -3120,9 +3132,9 @@
       ]
     },
     "Rabbit": {
-      "total": 69,
+      "total": 73,
       "on_topic": 6,
-      "off_topic": 63,
+      "off_topic": 67,
       "reviews": [
         {
           "source": "play_store",
@@ -3199,9 +3211,9 @@
       ]
     },
     "ADIB": {
-      "total": 102,
+      "total": 104,
       "on_topic": 1,
-      "off_topic": 101,
+      "off_topic": 103,
       "reviews": [
         {
           "source": "play_store",
@@ -3508,9 +3520,9 @@
       ]
     },
     "Khazna": {
-      "total": 50,
+      "total": 52,
       "on_topic": 3,
-      "off_topic": 47,
+      "off_topic": 49,
       "reviews": [
         {
           "source": "play_store",
