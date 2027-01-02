@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T15:39:48Z",
-  "total_rows": 7209,
+  "generated_at": "2027-01-02T14:20:52Z",
+  "total_rows": 7324,
   "clients": {
     "Amazon": {
-      "total": 5044,
+      "total": 5173,
       "on_topic": 208,
-      "off_topic": 4836,
+      "off_topic": 4965,
       "reviews": [
         {
           "source": "play_store",
@@ -2506,9 +2506,9 @@
       ]
     },
     "Thndr": {
-      "total": 114,
+      "total": 116,
       "on_topic": 22,
-      "off_topic": 92,
+      "off_topic": 94,
       "reviews": [
         {
           "source": "play_store",
@@ -2777,9 +2777,9 @@
       ]
     },
     "Klivvr": {
-      "total": 125,
+      "total": 126,
       "on_topic": 29,
-      "off_topic": 96,
+      "off_topic": 97,
       "reviews": [
         {
           "source": "play_store",
@@ -3132,10 +3132,22 @@
       ]
     },
     "Rabbit": {
-      "total": 73,
-      "on_topic": 6,
-      "off_topic": 67,
+      "total": 77,
+      "on_topic": 7,
+      "off_topic": 70,
       "reviews": [
+        {
+          "source": "play_store",
+          "post_date": "2026-12-21T16:16:03+00:00",
+          "language": "ar",
+          "raw_text": "التطبيق حلو بس المشكله ان لو كان طريقه الدفع أسهل زي فوري او فودافون كانت هتبقا حلو ولو كان لازم شهاده ميلاد لل أصغر من ١٦ والكبار بطاقه كان هياخد ٥ من٥",
+          "sentiment": "neutral",
+          "feedback_type": "feature_request",
+          "product_area": "nid_verification",
+          "severity": "low",
+          "claude_summary": "User suggests accepting birth certificates for under-16 riders and national ID for adults.",
+          "valify_scope": "true"
+        },
         {
           "source": "play_store",
           "post_date": "2026-09-24T13:11:23+00:00",
@@ -3211,9 +3223,9 @@
       ]
     },
     "ADIB": {
-      "total": 104,
+      "total": 106,
       "on_topic": 1,
-      "off_topic": 103,
+      "off_topic": 105,
       "reviews": [
         {
           "source": "play_store",
@@ -3230,9 +3242,9 @@
       ]
     },
     "Midbank": {
-      "total": 40,
+      "total": 41,
       "on_topic": 19,
-      "off_topic": 21,
+      "off_topic": 22,
       "reviews": [
         {
           "source": "play_store",
@@ -3520,9 +3532,9 @@
       ]
     },
     "Khazna": {
-      "total": 52,
+      "total": 53,
       "on_topic": 3,
-      "off_topic": 49,
+      "off_topic": 50,
       "reviews": [
         {
           "source": "play_store",
